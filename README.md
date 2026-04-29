@@ -499,5 +499,5 @@ Libraries used:
 
 ---
 
-*Frontier AI Risk Dashboard — Built for AI in Industry consulting contexts.*
-*Version 1.0 · April 2026 . Matthieu VANHILLE*
+*Frontier AI Risk Dashboard - Built for AI in Industry consulting contexts.*
+*Version 1.0 . April 2026 . Matthieu VANHILLE*
